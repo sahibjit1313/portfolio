@@ -1,0 +1,540 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sahib | HVAC Technician</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Montserrat', sans-serif;
+            scroll-behavior: smooth;
+        }
+        .title-font {
+            font-family: 'Playfair Display', serif;
+        }
+        .hero-gradient {
+            background: linear-gradient(135deg, #f8fafc 0%, #e2e8f0 100%);
+        }
+        .section-divider {
+            height: 100px;
+            background: linear-gradient(to bottom right, transparent 49.5%, white 50%), 
+                        linear-gradient(to top right, transparent 49.5%, white 50%);
+            background-size: 100% 50%;
+            background-repeat: no-repeat;
+            background-position: top, bottom;
+        }
+        .credential-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+        }
+        .testimonial-card {
+            transition: all 0.3s ease;
+        }
+        .testimonial-card:hover {
+            transform: translateY(-5px);
+        }
+        .social-post {
+            box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+            transition: all 0.3s ease;
+        }
+        .social-post:hover {
+            transform: scale(1.02);
+        }
+    </style>
+</head>
+<body class="bg-gray-50">
+    <!-- Navigation -->
+    <nav class="fixed w-full bg-white shadow-sm z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-16">
+                <div class="flex items-center">
+                    <span class="text-xl font-semibold text-gray-800 title-font">Sahib HVAC</span>
+                </div>
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="#about" class="text-gray-600 hover:text-blue-600 transition">About</a>
+                    <a href="#testimonials" class="text-gray-600 hover:text-blue-600 transition">Testimonials</a>
+                    <a href="#credentials" class="text-gray-600 hover:text-blue-600 transition">Credentials</a>
+                    <a href="#contact" class="bg-blue-600 text-white px-4 py-2 rounded-md hover:bg-blue-700 transition">Contact</a>
+                </div>
+                <div class="md:hidden flex items-center">
+                    <button id="menu-btn" class="text-gray-600">
+                        <svg class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+        <!-- Mobile menu -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white pb-4 px-4 shadow-lg">
+            <a href="#about" class="block py-2 text-gray-600 hover:text-blue-600 transition">About</a>
+            <a href="#testimonials" class="block py-2 text-gray-600 hover:text-blue-600 transition">Testimonials</a>
+            <a href="#credentials" class="block py-2 text-gray-600 hover:text-blue-600 transition">Credentials</a>
+            <a href="#contact" class="block mt-2 bg-blue-600 text-white px-4 py-2 rounded-md hover:bg-blue-700 transition text-center">Contact</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero-gradient pt-24 pb-20 md:pt-32 md:pb-28">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="md:flex items-center">
+                <div class="md:w-1/2 mb-10 md:mb-0">
+                    <h1 class="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-800 mb-6 title-font leading-tight">Hi, I'm <span class="text-blue-600">Sahib</span></h1>
+                    <h2 class="text-2xl md:text-3xl text-gray-600 mb-8">HVAC Technician Student at Humber College</h2>
+                    <p class="text-lg text-gray-600 mb-8">Precision-focused HVAC specialist with hands-on training in system installation, repair, and maintenance.</p>
+                    <div class="flex space-x-4">
+                        <a href="#contact" class="bg-blue-600 text-white px-6 py-3 rounded-md hover:bg-blue-700 transition font-medium">Get in Touch</a>
+                        <a href="#credentials" class="border border-blue-600 text-blue-600 px-6 py-3 rounded-md hover:bg-blue-50 transition font-medium">My Credentials</a>
+                    </div>
+                </div>
+                <div class="md:w-1/2 flex justify-center">
+                    <div class="relative">
+                        <div class="w-64 h-64 md:w-80 md:h-80 bg-blue-100 rounded-full overflow-hidden shadow-xl">
+                            <!-- Placeholder for actual photo -->
+                            <div class="w-full h-full bg-gray-300 flex items-center justify-center">
+                                <!-- <span class="text-gray-500">Professional Photo</span> -->
+                                 <img src="assets/sabi.jpeg" alt="">
+                            </div>
+                        </div>
+                        <div class="absolute -bottom-5 -right-5 bg-white p-4 rounded-lg shadow-md">
+                            <div class="flex items-center">
+                                <div class="bg-blue-100 p-2 rounded-full mr-3">
+                                    <i class="fas fa-tools text-blue-600"></i>
+                                </div>
+                                <div>
+                                    <p class="font-semibold text-gray-800">HVAC Specialist</p>
+                                    <p class="text-sm text-gray-500">Student Technician</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-gray-800 mb-4 title-font">About Me</h2>
+                <div class="w-20 h-1 bg-blue-600 mx-auto"></div>
+            </div>
+            
+            <div class="md:flex items-center">
+                <div class="md:w-1/2 mb-10 md:mb-0 md:pr-10">
+                    <h3 class="text-2xl font-semibold text-gray-800 mb-4">Overview & Uniqueness</h3>
+                    <p class="text-gray-600 mb-6">I am currently studying to become an HVAC technician, learning how to install, repair, and maintain heating, ventilation, and air conditioning systems. I have hands-on experience from my training and past work in customer service, which helps me communicate clearly with clients and solve problems quickly. I take pride in doing work carefully and making sure everything runs smoothly and safely.</p>
+                    
+                    <h3 class="text-2xl font-semibold text-gray-800 mb-4 mt-8">What I Enjoy Most</h3>
+                    <p class="text-gray-600 mb-6">I enjoy working with my hands and fixing things that aren't working properly. I like the feeling of solving a problem and seeing the results right away. I also enjoy learning about new tools and technology in the HVAC field.</p>
+                    
+                    <div class="mt-8">
+                        <h3 class="text-2xl font-semibold text-gray-800 mb-4">Skills & Expertise</h3>
+                        <div class="flex flex-wrap gap-4">
+                            <span class="bg-blue-100 text-blue-800 px-4 py-2 rounded-full">System Installation</span>
+                            <span class="bg-blue-100 text-blue-800 px-4 py-2 rounded-full">Troubleshooting</span>
+                            <span class="bg-blue-100 text-blue-800 px-4 py-2 rounded-full">Preventive Maintenance</span>
+                            <span class="bg-blue-100 text-blue-800 px-4 py-2 rounded-full">Customer Service</span>
+                            <span class="bg-blue-100 text-blue-800 px-4 py-2 rounded-full">Safety Compliance</span>
+                            <span class="bg-blue-100 text-blue-800 px-4 py-2 rounded-full">Technical Documentation</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="md:w-1/2">
+                    <h3 class="text-2xl font-semibold text-gray-800 mb-4">Accomplishments</h3>
+                    <div class="bg-gray-50 p-6 rounded-lg border border-gray-200">
+                        <div class="flex mb-6">
+                            <div class="bg-blue-100 p-3 rounded-full mr-4 flex-shrink-0">
+                                <i class="fas fa-medal text-blue-600 text-xl"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-semibold text-gray-800 mb-1">Furnace Repair Excellence</h4>
+                                <p class="text-gray-600">Identified and repaired a critical wiring issue in a malfunctioning furnace during lab training that others had missed, restoring full system functionality.</p>
+                            </div>
+                        </div>
+                        <div class="flex">
+                            <div class="bg-blue-100 p-3 rounded-full mr-4 flex-shrink-0">
+                                <i class="fas fa-check-circle text-blue-600 text-xl"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-semibold text-gray-800 mb-1">AC Unit Installation</h4>
+                                <p class="text-gray-600">Successfully installed and tested an air conditioning unit as part of practical class, following all safety procedures and technical specifications.</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="mt-8 grid grid-cols-2 gap-4">
+                        <div class="bg-gray-50 p-4 rounded-lg border border-gray-200 text-center">
+                            <div class="text-blue-600 text-3xl mb-2">
+                                <i class="fas fa-bolt"></i>
+                            </div>
+                            <h4 class="font-semibold text-gray-800">Energy Efficient</h4>
+                            <p class="text-gray-600 text-sm">Focus on optimizing system performance</p>
+                        </div>
+                        <div class="bg-gray-50 p-4 rounded-lg border border-gray-200 text-center">
+                            <div class="text-blue-600 text-3xl mb-2">
+                                <i class="fas fa-shield-alt"></i>
+                            </div>
+                            <h4 class="font-semibold text-gray-800">Safety First</h4>
+                            <p class="text-gray-600 text-sm">Certified in all safety protocols</p>
+                        </div>
+                        <div class="bg-gray-50 p-4 rounded-lg border border-gray-200 text-center">
+                            <div class="text-blue-600 text-3xl mb-2">
+                                <i class="fas fa-clock"></i>
+                            </div>
+                            <h4 class="font-semibold text-gray-800">Reliable</h4>
+                            <p class="text-gray-600 text-sm">Consistent quality workmanship</p>
+                        </div>
+                        <div class="bg-gray-50 p-4 rounded-lg border border-gray-200 text-center">
+                            <div class="text-blue-600 text-3xl mb-2">
+                                <i class="fas fa-headset"></i>
+                            </div>
+                            <h4 class="font-semibold text-gray-800">Communication</h4>
+                            <p class="text-gray-600 text-sm">Clear explanations for clients</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="py-20 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-gray-800 mb-4 title-font">Testimonials</h2>
+                <div class="w-20 h-1 bg-blue-600 mx-auto"></div>
+                <p class="text-gray-600 max-w-2xl mx-auto mt-4">What my instructors and colleagues say about my work</p>
+            </div>
+            
+            <div class="grid md:grid-cols-2 gap-8">
+                <div class="testimonial-card bg-white p-8 rounded-lg shadow-md hover:shadow-lg transition">
+                    <div class="flex items-center mb-6">
+                        <div class="bg-blue-100 p-3 rounded-full mr-4">
+                            <i class="fas fa-user-tie text-blue-600 text-xl"></i>
+                        </div>
+                        <div>
+                            <h4 class="font-semibold text-gray-800">Mr. Robert Hill</h4>
+                            <p class="text-gray-500">HVAC Instructor, Humber College</p>
+                        </div>
+                    </div>
+                    <p class="text-gray-600 italic mb-6">"Sahib is one of the most dedicated students in our HVAC program. He approaches every task with attention to detail and a genuine interest in learning. His ability to troubleshoot problems quickly and safely sets him apart from many other students."</p>
+                    <div class="flex text-yellow-400">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                </div>
+                
+                <div class="testimonial-card bg-white p-8 rounded-lg shadow-md hover:shadow-lg transition">
+                    <div class="flex items-center mb-6">
+                        <div class="bg-blue-100 p-3 rounded-full mr-4">
+                            <i class="fas fa-users text-blue-600 text-xl"></i>
+                        </div>
+                        <div>
+                            <h4 class="font-semibold text-gray-800">Jason Lee</h4>
+                            <p class="text-gray-500">HVAC Classmate & Team Project Lead</p>
+                        </div>
+                    </div>
+                    <p class="text-gray-600 italic mb-6">"I worked with Sahib on a furnace repair project during training, and I was impressed by how calm and focused he stayed under pressure. He found the root of the problem in minutes and guided our team through the repair step-by-step. He's someone you can count on to get the job done right."</p>
+                    <div class="flex text-yellow-400">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Credentials Section -->
+    <section id="credentials" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-gray-800 mb-4 title-font">Credentials</h2>
+                <div class="w-20 h-1 bg-blue-600 mx-auto"></div>
+                <p class="text-gray-600 max-w-2xl mx-auto mt-4">My professional certifications and qualifications</p>
+            </div>
+            
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="credential-card bg-white p-6 rounded-lg border border-gray-200 shadow-sm hover:shadow-md transition">
+                    <div class="bg-blue-100 p-4 rounded-full w-16 h-16 flex items-center justify-center mb-4 mx-auto">
+                        <i class="fas fa-graduation-cap text-blue-600 text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold text-center text-gray-800 mb-2">HVAC Technician Diploma</h3>
+                    <p class="text-gray-600 text-center mb-4">Humber College</p>
+                    <p class="text-gray-600 text-sm">Completed the full HVAC Technician program at Humber College, gaining hands-on experience in installing, repairing, and maintaining heating, ventilation, and air conditioning systems. Graduated with strong technical skills and a focus on safety and customer service.</p>
+                </div>
+                
+                <div class="credential-card bg-white p-6 rounded-lg border border-gray-200 shadow-sm hover:shadow-md transition">
+                    <div class="bg-blue-100 p-4 rounded-full w-16 h-16 flex items-center justify-center mb-4 mx-auto">
+                        <i class="fas fa-fire text-blue-600 text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold text-center text-gray-800 mb-2">Gas Technician 2 (G2) License</h3>
+                    <p class="text-gray-600 text-center mb-4">TSSA Certified</p>
+                    <p class="text-gray-600 text-sm">Licensed by the Technical Standards & Safety Authority to work on gas-fired equipment up to 400,000 BTUH. Skilled in safe installation, service, and troubleshooting of furnaces, boilers, and gas appliances.</p>
+                </div>
+                
+                <div class="credential-card bg-white p-6 rounded-lg border border-gray-200 shadow-sm hover:shadow-md transition">
+                    <div class="bg-blue-100 p-4 rounded-full w-16 h-16 flex items-center justify-center mb-4 mx-auto">
+                        <i class="fas fa-leaf text-blue-600 text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold text-center text-gray-800 mb-2">ODP Certification</h3>
+                    <p class="text-gray-600 text-center mb-4">Ozone Depletion Prevention</p>
+                    <p class="text-gray-600 text-sm">Certified to handle and work with refrigerants safely, following all environmental regulations. Trained in proper recovery, recycling, and disposal techniques for HVAC systems.</p>
+                </div>
+            </div>
+            
+            <div class="mt-16 bg-blue-50 p-8 rounded-lg border border-blue-100">
+                <div class="md:flex items-center">
+                    <div class="md:w-2/3 mb-6 md:mb-0">
+                        <h3 class="text-2xl font-semibold text-gray-800 mb-2">Ready to discuss your HVAC needs?</h3>
+                        <p class="text-gray-600">Whether you need installation, repair, or maintenance services, I'm committed to providing top-quality work with attention to detail and safety.</p>
+                    </div>
+                    <div class="md:w-1/3 flex justify-center md:justify-end">
+                        <a href="#contact" class="bg-blue-600 text-white px-6 py-3 rounded-md hover:bg-blue-700 transition font-medium">Contact Me</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Social Media Post Section -->
+    <section class="py-20 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-gray-800 mb-4 title-font">Social Media Post</h2>
+                <div class="w-20 h-1 bg-blue-600 mx-auto"></div>
+                <p class="text-gray-600 max-w-2xl mx-auto mt-4">A sample professional post showcasing my HVAC expertise</p>
+            </div>
+            
+            <div class="max-w-md mx-auto">
+                <div class="social-post bg-white rounded-xl overflow-hidden shadow-md">
+                    <div class="p-4 border-b border-gray-200">
+                        <div class="flex items-center">
+                            <div class="w-10 h-10 rounded-full bg-gray-300 flex items-center justify-center mr-3">
+                                <i class="fas fa-user text-gray-500"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-semibold text-gray-800">Sahib HVAC</h4>
+                                <p class="text-xs text-gray-500">2h ago · <i class="fas fa-globe-americas"></i></p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="p-4">
+                        <p class="text-gray-800 mb-4">Just completed a challenging furnace repair in our lab training today! 🛠️🔥</p>
+                        <p class="text-gray-600 mb-4">Diagnosed and fixed a complex wiring issue that was causing intermittent operation. Remember, regular maintenance is key to preventing these kinds of problems in your home HVAC system!</p>
+                        <p class="text-gray-600 mb-4">#HVACLife #TechnicalSkills #PreventiveMaintenance #HumberCollege</p>
+                    </div>
+                    <div class="px-4 pb-4">
+                        <div class="bg-gray-100 rounded-lg overflow-hidden">
+                            <div class="h-48 bg-gray-300 flex items-center justify-center">
+                                <i class="fas fa-image text-gray-500 text-2xl"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="px-4 py-3 border-t border-gray-200 flex justify-between text-gray-500">
+                        <button class="flex items-center hover:text-blue-600">
+                            <i class="far fa-thumbs-up mr-2"></i> Like
+                        </button>
+                        <button class="flex items-center hover:text-blue-600">
+                            <i class="far fa-comment mr-2"></i> Comment
+                        </button>
+                        <button class="flex items-center hover:text-blue-600">
+                            <i class="far fa-share-square mr-2"></i> Share
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-20 bg-blue-600 text-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold mb-4 title-font">Get In Touch</h2>
+                <div class="w-20 h-1 bg-white mx-auto"></div>
+                <p class="max-w-2xl mx-auto mt-4">Ready to discuss your HVAC needs or have questions about my services?</p>
+            </div>
+            
+            <div class="md:flex">
+                <div class="md:w-1/2 mb-10 md:mb-0 md:pr-10">
+                    <h3 class="text-2xl font-semibold mb-6">Contact Information</h3>
+                    <div class="space-y-6">
+                        <div class="flex items-start">
+                            <div class="bg-blue-700 p-3 rounded-full mr-4 flex-shrink-0">
+                                <i class="fas fa-envelope"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-semibold mb-1">Email</h4>
+                                <p>sahib.hvac@example.com</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start">
+                            <div class="bg-blue-700 p-3 rounded-full mr-4 flex-shrink-0">
+                                <i class="fas fa-phone-alt"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-semibold mb-1">Phone</h4>
+                                <a href="tel:4378383372">+1 (437) 838-3372</a>
+                            </div>
+                        </div>
+                        <div class="flex items-start">
+                            <div class="bg-blue-700 p-3 rounded-full mr-4 flex-shrink-0">
+                                <i class="fas fa-map-marker-alt"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-semibold mb-1">Location</h4>
+                                <p>Toronto, ON<br>Humber College Campus</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="mt-10">
+                        <h3 class="text-2xl font-semibold mb-6">Follow Me</h3>
+                        <div class="flex space-x-4">
+                            <a href="#" class="bg-blue-700 p-3 rounded-full hover:bg-blue-800 transition">
+                                <i class="fab fa-linkedin-in"></i>
+                            </a>
+                            <a href="#" class="bg-blue-700 p-3 rounded-full hover:bg-blue-800 transition">
+                                <i class="fab fa-twitter"></i>
+                            </a>
+                            <a href="#" class="bg-blue-700 p-3 rounded-full hover:bg-blue-800 transition">
+                                <i class="fab fa-facebook-f"></i>
+                            </a>
+                            <a href="#" class="bg-blue-700 p-3 rounded-full hover:bg-blue-800 transition">
+                                <i class="fab fa-instagram"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="md:w-1/2">
+                    <form class="bg-white p-8 rounded-lg shadow-lg text-gray-800">
+                        <h3 class="text-2xl font-semibold mb-6 text-gray-800">Send a Message</h3>
+                        <div class="mb-4">
+                            <label class="block text-gray-700 mb-2" for="name">Name</label>
+                            <input type="text" id="name" class="w-full px-4 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-600">
+                        </div>
+                        <div class="mb-4">
+                            <label class="block text-gray-700 mb-2" for="email">Email</label>
+                            <input type="email" id="email" class="w-full px-4 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-600">
+                        </div>
+                        <div class="mb-4">
+                            <label class="block text-gray-700 mb-2" for="subject">Subject</label>
+                            <input type="text" id="subject" class="w-full px-4 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-600">
+                        </div>
+                        <div class="mb-6">
+                            <label class="block text-gray-700 mb-2" for="message">Message</label>
+                            <textarea id="message" rows="4" class="w-full px-4 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-600"></textarea>
+                        </div>
+                        <button type="submit" class="w-full bg-blue-600 text-white py-3 rounded-md hover:bg-blue-700 transition font-medium">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="md:flex md:justify-between">
+                <div class="mb-8 md:mb-0">
+                    <h3 class="text-xl font-semibold mb-4 title-font">Sahib HVAC</h3>
+                    <p class="text-gray-400 max-w-xs">Precision-focused HVAC technician with hands-on training in system installation, repair, and maintenance.</p>
+                </div>
+                <div class="grid grid-cols-2 gap-8 md:grid-cols-3">
+                    <div>
+                        <h4 class="text-lg font-semibold mb-4">Quick Links</h4>
+                        <ul class="space-y-2">
+                            <li><a href="#about" class="text-gray-400 hover:text-white transition">About</a></li>
+                            <li><a href="#testimonials" class="text-gray-400 hover:text-white transition">Testimonials</a></li>
+                            <li><a href="#credentials" class="text-gray-400 hover:text-white transition">Credentials</a></li>
+                            <li><a href="#contact" class="text-gray-400 hover:text-white transition">Contact</a></li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h4 class="text-lg font-semibold mb-4">Services</h4>
+                        <ul class="space-y-2">
+                            <li class="text-gray-400">HVAC Installation</li>
+                            <li class="text-gray-400">System Repair</li>
+                            <li class="text-gray-400">Preventive Maintenance</li>
+                            <li class="text-gray-400">Troubleshooting</li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h4 class="text-lg font-semibold mb-4">Contact</h4>
+                        <ul class="space-y-2">
+                            <li class="text-gray-400">sahib.hvac@example.com</li>
+                            <li class="text-gray-400">(416) 555-0199</li>
+                            <li class="text-gray-400">Toronto, ON</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div class="border-t border-gray-800 mt-12 pt-8 text-center text-gray-400">
+                <p>&copy; 2023 Sahib HVAC. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile menu toggle
+        document.getElementById('menu-btn').addEventListener('click', function() {
+            document.getElementById('mobile-menu').classList.toggle('hidden');
+        });
+
+        // Smooth scrolling for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+                
+                // Close mobile menu if open
+                document.getElementById('mobile-menu').classList.add('hidden');
+            });
+        });
+
+        // Animation on scroll
+        function animateOnScroll() {
+            const elements = document.querySelectorAll('.credential-card, .testimonial-card, .social-post');
+            
+            elements.forEach(element => {
+                const elementPosition = element.getBoundingClientRect().top;
+                const screenPosition = window.innerHeight / 1.3;
+                
+                if(elementPosition < screenPosition) {
+                    element.style.opacity = '1';
+                    element.style.transform = 'translateY(0)';
+                }
+            });
+        }
+
+        // Set initial state for animated elements
+        document.querySelectorAll('.credential-card, .testimonial-card, .social-post').forEach(element => {
+            element.style.opacity = '0';
+            element.style.transform = 'translateY(20px)';
+            element.style.transition = 'all 0.6s ease-out';
+        });
+
+        // Run animation on load and scroll
+        window.addEventListener('load', animateOnScroll);
+        window.addEventListener('scroll', animateOnScroll);
+    </script>
+</body>
+</html>
