@@ -327,20 +327,21 @@
                                 <i class="fas fa-user text-gray-500"></i>
                             </div>
                             <div>
-                                <h4 class="font-semibold text-gray-800">Sahib HVAC</h4>
-                                <p class="text-xs text-gray-500">2h ago · <i class="fas fa-globe-americas"></i></p>
+                                <h4 class="font-semibold text-gray-800">Sahibjit Singh</h4>
+                                <p id="time-ago" class="text-xs text-gray-500">2h ago · <i class="fas fa-globe-americas"></i></p>
                             </div>
                         </div>
                     </div>
                     <div class="p-4">
                         <p class="text-gray-800 mb-4">Just completed a challenging furnace repair in our lab training today! 🛠️🔥</p>
-                        <p class="text-gray-600 mb-4">Diagnosed and fixed a complex wiring issue that was causing intermittent operation. Remember, regular maintenance is key to preventing these kinds of problems in your home HVAC system!</p>
-                        <p class="text-gray-600 mb-4">#HVACLife #TechnicalSkills #PreventiveMaintenance #HumberCollege</p>
+                        <p class="text-gray-800 mb-4">Diagnosed and fixed a complex wiring issue that was causing intermittent operation. Remember, regular maintenance is key to preventing these kinds of problems in your home HVAC system!</p>
+                        <p class="text-blue-600 mb-4">#HVACLife #TechnicalSkills #PreventiveMaintenance #HumberCollege</p>
                     </div>
                     <div class="px-4 pb-4">
                         <div class="bg-gray-100 rounded-lg overflow-hidden">
-                            <div class="h-48 bg-gray-300 flex items-center justify-center">
-                                <i class="fas fa-image text-gray-500 text-2xl"></i>
+                            <div class="h-80 bg-gray-300 flex items-center justify-center">
+                                <!-- <i class="fas fa-image text-gray-500 text-2xl"></i> -->
+                                <img src="assets/furnace-repair.webp" alt="">
                             </div>
                         </div>
                     </div>
@@ -379,7 +380,7 @@
                             </div>
                             <div>
                                 <h4 class="font-semibold mb-1">Email</h4>
-                                <p>sahib.hvac@example.com</p>
+                                <a href="mailto:sahibjitsingh501@gmail.com">sahibjitsingh501@gmail.com</a>
                             </div>
                         </div>
                         <div class="flex items-start">
@@ -477,8 +478,8 @@
                     <div>
                         <h4 class="text-lg font-semibold mb-4">Contact</h4>
                         <ul class="space-y-2">
-                            <li class="text-gray-400">sahib.hvac@example.com</li>
-                            <li class="text-gray-400">(416) 555-0199</li>
+                            <li class="text-gray-400"><a href="mailto:sahibjitsingh501@gmail.com">sahibjitsingh501@gmail.com</a></li>
+                            <li class="text-gray-400"><a href="tel:+14378383372">+1 (437) 838-3372</a></li>
                             <li class="text-gray-400">Toronto, ON</li>
                         </ul>
                     </div>
@@ -535,6 +536,35 @@
         // Run animation on load and scroll
         window.addEventListener('load', animateOnScroll);
         window.addEventListener('scroll', animateOnScroll);
+    </script>
+
+    <script>
+        function timeAgoDisplay(targetDateTime) {
+            const now = new Date();
+            const diffMs = now - targetDateTime; // difference in milliseconds
+
+            const seconds = Math.floor(diffMs / 1000);
+            const minutes = Math.floor(seconds / 60);
+            const hours = Math.floor(minutes / 60);
+            const days = Math.floor(hours / 24);
+
+            let result;
+            if (seconds < 60) {
+                result = `${seconds} sec ago`;
+            } else if (minutes < 60) {
+                result = `${minutes} min ago`;
+            } else if (hours < 24) {
+                result = `${hours} hrs ago`;
+            } else {
+                result = `${days} days ago`;
+            }
+
+            document.getElementById("time-ago").innerHTML = result + ' · <i class="fas fa-globe-americas"></i>';
+        }
+
+        // Example usage — fixed datetime
+        const myDateTime = new Date("2025-08-11T08:00:00"); // 11 Aug 2025, 9 AM
+        timeAgoDisplay(myDateTime);
     </script>
 </body>
 </html>
