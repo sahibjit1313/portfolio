@@ -6,6 +6,10 @@
     <title>Sahib | HVAC Technician</title>
     <script src="https://cdn.tailwindcss.com"></script>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link
+  rel="stylesheet"
+  href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"
+/>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -311,55 +315,122 @@
     </section>
 
     <!-- Social Media Post Section -->
-    <section class="py-20 bg-gray-50">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="text-center mb-16">
-                <h2 class="text-3xl md:text-4xl font-bold text-gray-800 mb-4 title-font">Social Media Post</h2>
-                <div class="w-20 h-1 bg-blue-600 mx-auto"></div>
-                <p class="text-gray-600 max-w-2xl mx-auto mt-4">A sample professional post showcasing my HVAC expertise</p>
+<section class="py-20 bg-gray-50">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="text-center lg:mb-16 mb-8">
+      <h2 class="text-3xl md:text-4xl font-bold text-gray-800 mb-4 title-font">
+        Social Media Posts
+      </h2>
+      <div class="w-20 h-1 bg-blue-600 mx-auto"></div>
+      <p class="text-gray-600 max-w-2xl mx-auto mt-4">
+        A few highlights from my HVAC journey and beyond
+      </p>
+    </div>
+
+    <!-- Swiper container for mobile, grid for large screens -->
+    <div class="swiper lg:!overflow-visible p-2">
+      <div class="swiper-wrapper lg:grid lg:grid-cols-3 lg:gap-8">
+
+        <!-- Post 1 -->
+        <div class="swiper-slide">
+          <div class="social-post bg-white rounded-xl overflow-hidden shadow-md">
+            <div class="p-4 border-b border-gray-200 flex items-center">
+              <div class="w-10 h-10 border-2 border-blue-500 rounded-full bg-gray-300 overflow-hidden flex items-center justify-center mr-3">
+                <!-- <i class="fas fa-user text-gray-500"></i> -->
+                 <img src="assets/dp-sabi.jpeg" alt="">
+              </div>
+              <div>
+                <h4 class="font-semibold text-gray-800">Sahibjit Singh</h4>
+                <p id="post1" class="text-xs text-gray-500"> · <i class="fas fa-globe-americas"></i></p>
+              </div>
             </div>
-            
-            <div class="max-w-md mx-auto">
-                <div class="social-post bg-white rounded-xl overflow-hidden shadow-md">
-                    <div class="p-4 border-b border-gray-200">
-                        <div class="flex items-center">
-                            <div class="w-10 h-10 rounded-full bg-gray-300 flex items-center justify-center mr-3">
-                                <i class="fas fa-user text-gray-500"></i>
-                            </div>
-                            <div>
-                                <h4 class="font-semibold text-gray-800">Sahibjit Singh</h4>
-                                <p id="time-ago" class="text-xs text-gray-500">2h ago · <i class="fas fa-globe-americas"></i></p>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="p-4">
-                        <p class="text-gray-800 mb-4">Just completed a challenging furnace repair in our lab training today! 🛠️🔥</p>
-                        <p class="text-gray-800 mb-4">Diagnosed and fixed a complex wiring issue that was causing intermittent operation. Remember, regular maintenance is key to preventing these kinds of problems in your home HVAC system!</p>
-                        <p class="text-blue-600 mb-4">#HVACLife #TechnicalSkills #PreventiveMaintenance #HumberCollege</p>
-                    </div>
-                    <div class="px-4 pb-4">
-                        <div class="bg-gray-100 rounded-lg overflow-hidden">
-                            <div class="h-80 bg-gray-300 flex items-center justify-center">
-                                <!-- <i class="fas fa-image text-gray-500 text-2xl"></i> -->
-                                <img src="assets/furnace-repair.webp" alt="">
-                            </div>
-                        </div>
-                    </div>
-                    <div class="px-4 py-3 border-t border-gray-200 flex justify-between text-gray-500">
-                        <button class="flex items-center hover:text-blue-600">
-                            <i class="far fa-thumbs-up mr-2"></i> Like
-                        </button>
-                        <button class="flex items-center hover:text-blue-600">
-                            <i class="far fa-comment mr-2"></i> Comment
-                        </button>
-                        <button class="flex items-center hover:text-blue-600">
-                            <i class="far fa-share-square mr-2"></i> Share
-                        </button>
-                    </div>
-                </div>
+            <div class="p-4">
+              <p class="text-gray-800 mb-4">
+                Just completed a challenging furnace repair in lab training! 🛠️🔥
+              </p>
+              <p class="text-blue-600 mb-4">
+                #HVACLife #TechnicalSkills #PreventiveMaintenance
+              </p>
+              <div class="bg-gray-100 rounded-lg overflow-hidden h-64">
+                <img src="assets/furnace-repair.webp" alt="" class="object-cover w-full h-full" />
+              </div>
             </div>
+            <div class="px-4 py-3 border-t border-gray-200 flex justify-between text-gray-500">
+              <button class="flex items-center hover:text-blue-600"><i class="far fa-thumbs-up mr-2"></i> Like</button>
+              <button class="flex items-center hover:text-blue-600"><i class="far fa-comment mr-2"></i> Comment</button>
+              <button class="flex items-center hover:text-blue-600"><i class="far fa-share-square mr-2"></i> Share</button>
+            </div>
+          </div>
         </div>
-    </section>
+
+        <!-- Post 2 -->
+        <div class="swiper-slide">
+          <div class="social-post bg-white rounded-xl overflow-hidden shadow-md">
+            <div class="p-4 border-b border-gray-200 flex items-center">
+              <div class="w-10 h-10 border-2 border-blue-500 rounded-full bg-gray-300 overflow-hidden flex items-center justify-center mr-3">
+                <!-- <i class="fas fa-user text-gray-500"></i> -->
+                 <img src="assets/dp-sabi.jpeg" alt="">
+              </div>
+              <div>
+                <h4 class="font-semibold text-gray-800">Sahibjit Singh</h4>
+                <p id="post2" class="text-xs text-gray-500">1 day ago · <i class="fas fa-globe-americas"></i></p>
+              </div>
+            </div>
+            <div class="p-4">
+              <p class="text-gray-800 mb-4">
+                Installed an energy-efficient AC unit for a client today! Cooling their home while saving money. ❄️💡
+              </p>
+              <p class="text-blue-600 mb-4">
+                #EnergyEfficiency #CoolingSolutions
+              </p>
+              <div class="bg-gray-100 rounded-lg overflow-hidden h-64">
+                <img src="assets/central-air-condition.jpg" alt="" class="object-cover w-full h-full" />
+              </div>
+            </div>
+            <div class="px-4 py-3 border-t border-gray-200 flex justify-between text-gray-500">
+              <button class="flex items-center hover:text-blue-600"><i class="far fa-thumbs-up mr-2"></i> Like</button>
+              <button class="flex items-center hover:text-blue-600"><i class="far fa-comment mr-2"></i> Comment</button>
+              <button class="flex items-center hover:text-blue-600"><i class="far fa-share-square mr-2"></i> Share</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Post 3 -->
+        <div class="swiper-slide">
+          <div class="social-post bg-white rounded-xl overflow-hidden shadow-md">
+            <div class="p-4 border-b border-gray-200 flex items-center">
+              <div class="w-10 h-10 border-2 border-blue-500 rounded-full bg-gray-300 overflow-hidden flex items-center justify-center mr-3">
+                <!-- <i class="fas fa-user text-gray-500"></i> -->
+                 <img src="assets/dp-sabi.jpeg" alt="">
+              </div>
+              <div>
+                <h4 class="font-semibold text-gray-800">Sahibjit Singh</h4>
+                <p id="post3" class="text-xs text-gray-500">3 days ago · <i class="fas fa-globe-americas"></i></p>
+              </div>
+            </div>
+            <div class="p-4">
+              <p class="text-gray-800 mb-4">
+                Conducted a workshop on basic HVAC maintenance for homeowners. Knowledge is power! 📚🏠
+              </p>
+              <p class="text-blue-600 mb-4">
+                #HVACTips #Workshops #HomeCare
+              </p>
+              <div class="bg-gray-100 rounded-lg overflow-hidden h-64">
+                <img src="assets/hrac-tech-3.jpg" alt="" class="object-cover w-full h-full" />
+              </div>
+            </div>
+            <div class="px-4 py-3 border-t border-gray-200 flex justify-between text-gray-500">
+              <button class="flex items-center hover:text-blue-600"><i class="far fa-thumbs-up mr-2"></i> Like</button>
+              <button class="flex items-center hover:text-blue-600"><i class="far fa-comment mr-2"></i> Comment</button>
+              <button class="flex items-center hover:text-blue-600"><i class="far fa-share-square mr-2"></i> Share</button>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+</section>
 
     <!-- Contact Section -->
     <section id="contact" class="py-20 bg-blue-600 text-white">
@@ -491,6 +562,26 @@
         </div>
     </footer>
 
+    <!-- Include Swiper JS -->
+<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+<script>
+  new Swiper(".swiper", {
+    slidesPerView: 1.2,
+    spaceBetween: 20,
+    pagination: {
+      el: ".swiper-pagination",
+      clickable: true,
+    },
+    breakpoints: {
+      1024: {
+        slidesPerView: 3,
+        spaceBetween: 30,
+      },
+    },
+  });
+</script>
+
     <script>
         // Mobile menu toggle
         document.getElementById('menu-btn').addEventListener('click', function() {
@@ -539,9 +630,10 @@
     </script>
 
     <script>
-        function timeAgoDisplay(targetDateTime) {
+        function timeAgoDisplay(targetDateTime, postid) {
             const now = new Date();
             const diffMs = now - targetDateTime; // difference in milliseconds
+            console.log(postid)
 
             const seconds = Math.floor(diffMs / 1000);
             const minutes = Math.floor(seconds / 60);
@@ -559,12 +651,19 @@
                 result = `${days} days ago`;
             }
 
-            document.getElementById("time-ago").innerHTML = result + ' · <i class="fas fa-globe-americas"></i>';
+            document.getElementById(`${postid}`).innerHTML = result + ' · <i class="fas fa-globe-americas"></i>';
         }
 
         // Example usage — fixed datetime
         const myDateTime = new Date("2025-08-11T08:00:00"); // 11 Aug 2025, 9 AM
-        timeAgoDisplay(myDateTime);
+        const myDateTime2 = new Date("2025-08-09T10:00:00"); // 11 Aug 2025, 9 AM
+        const myDateTime3 = new Date("2025-08-04T11:00:00"); // 11 Aug 2025, 9 AM
+        const timesArr = [myDateTime, myDateTime2, myDateTime3]
+        for (let index = 0; index < timesArr.length; index++) {
+            console.log(timesArr[index])
+            timeAgoDisplay(timesArr[index], `post${index+1}`);
+        }
+        
     </script>
 </body>
 </html>
